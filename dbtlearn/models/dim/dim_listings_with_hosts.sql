@@ -4,7 +4,7 @@ WITH l AS (
 ),
 h AS (
     SELECT * 
-    FROM {{ ref('dim_hosts_cleaned') }}
+    FROM {{ ref('dim_hosts_cleansed') }}
 )
 
 SELECT 
