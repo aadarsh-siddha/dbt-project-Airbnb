@@ -1,4 +1,4 @@
-{% snapshot scd_raw_listings %}
+{% snapshot raw_scd_listings %}
 
 {{
    config(

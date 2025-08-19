@@ -1,4 +1,4 @@
-{% snapshot scd_raw_hosts %}
+{% snapshot raw_scd_hosts %}
 
 {{
    config(
